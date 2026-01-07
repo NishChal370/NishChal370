@@ -1,4 +1,4 @@
-Hi 👋 My name is Nish Chal
+Hi 👋 My name is Nischal Bishwokarma
 ==========================
 
 * 🌍  I'm based in Kathmandu; Nepal
