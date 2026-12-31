@@ -2,7 +2,7 @@ Hi 👋 My name is Nischal Bishwokarma
 ==========================
 
 * 🌍  I'm based in Melbourne; Australia
-* ✉️  You can contact me at [nishchal.370@gmail.com](mailto:nishchal.370@gmail.com)
+* ✉️  You can contact me at [nischal2901@gmail.com](mailto:nischal2901@gmail.com)
 
 ### Skills
 
